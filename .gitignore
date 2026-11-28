@@ -10,4 +10,5 @@ __pycache__/
 .pytest_cache/
 artifacts/
 recordings/
+demo_output/
 *.mp4
